@@ -144,3 +144,8 @@ vite.config.ts.timestamp-*
 
 public/data/
 functions/generated/
+
+## LLM
+.agents/plans/
+.agents/sessions/
+
